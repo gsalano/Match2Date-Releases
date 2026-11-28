@@ -1,5 +1,21 @@
 # Novidades do Match2Date
 
+## 2026.11.21 · 28/11/2026
+
+### Novidades
+
+- Em Ajustes › Redes, cada rede (Tinder, WhatsApp e Instagram) tem o botão "Sair da conta / trocar", que abre o site numa janela para você sair da conta ou entrar em outra.
+- No calendário "Dias do date", toque duas vezes num dia para deixá-lo verde: o bot dá preferência a esses dias para os próximos encontros.
+
+### Melhorias
+
+- A agenda no celular abre mais rápido, carregando aos poucos.
+
+### Correções
+
+- As mensagens de aviso no grupo voltaram a sair quando a caixa de texto do WhatsApp ficava escondida.
+- A barra de baixo no celular não fica mais larga que a tela.
+
 ## 2026.11.20 · 27/11/2026
 
 ### Novidades
