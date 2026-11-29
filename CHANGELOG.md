@@ -1,5 +1,17 @@
 # Novidades do Match2Date
 
+## 2026.11.22 · 29/11/2026
+
+### Novidades
+- Com o bot desligado, o grupo de avisos do WhatsApp e o acesso pelo celular continuam funcionando.
+
+### Melhorias
+- A agenda e a lista de conversas abrem bem mais rápido, inclusive no celular.
+- Quando a IA ficava sem créditos, o bot agora confere de novo toda vez que é ligado.
+
+### Correções
+- Algumas respostas do Tinder não saíam porque a caixa de mensagem ficava coberta; agora saem normalmente.
+
 ## 2026.11.21 · 28/11/2026
 
 ### Novidades
