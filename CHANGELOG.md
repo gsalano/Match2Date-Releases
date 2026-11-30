@@ -1,5 +1,17 @@
 # Novidades do Match2Date
 
+## 2026.11.25 · 30/11/2026
+
+### Novidades
+- Agora dá para usar o ChatGPT como a IA que escreve por você, além das que já existiam.
+- Nova opção nos Ajustes: o bot pode parar quando a IA chegar na porcentagem de uso que você escolher, e passar para outra IA ou esperar a cota renovar.
+
+### Melhorias
+- Em cada IA conectada, os Ajustes mostram quanto da cota já foi usada e quando ela renova.
+- Na escolha do ChatGPT, só aparecem os modelos que a sua conta libera.
+- Os Ajustes explicam melhor os limites de respostas por hora e por dia.
+- Os avisos de erro ficaram mais claros, sem mostrar caminhos de pasta do computador.
+
 ## 2026.11.24 · 30/11/2026
 
 ### Novidades
