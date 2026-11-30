@@ -1,5 +1,16 @@
 # Novidades do Match2Date
 
+## 2026.11.23 · 29/11/2026
+
+### Novidades
+- Um botão de raio em cada pessoa da fila manda ela para o topo: o bot atende ela logo em seguida.
+- Os errinhos de digitação ficaram mais naturais: às vezes o bot troca uma letra pela tecla vizinha.
+
+### Melhorias
+- O Início mostra quantos próximos dates você tem.
+- Os indicadores do Início ficam sempre com a mesma altura, mesmo na janela pequena.
+- O bot gasta bem menos da sua IA a cada resposta.
+
 ## 2026.11.22 · 29/11/2026
 
 ### Novidades
