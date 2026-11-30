@@ -1,5 +1,20 @@
 # Novidades do Match2Date
 
+## 2026.11.24 · 30/11/2026
+
+### Novidades
+- Agora dá para puxar papo com uma lista de nomes no Tinder.
+- O bot abre a conversa no Instagram com uma abertura simples quando não há nada específico para comentar.
+- Um emoji seu numa conversa em andamento faz o bot retomar o papo.
+
+### Melhorias
+- O Instagram passou a perceber mais rápido quem te escreveu, olhando a prévia da lista de conversas.
+- Uma conversa nova do Instagram é ligada sozinha à mesma pessoa do Tinder.
+- Pessoas deixaram de aparecer repetidas nas listas das redes.
+
+### Correções
+- O @ do Instagram não é mais confundido com uma palavra qualquer que vem depois de "perfil".
+
 ## 2026.11.23 · 29/11/2026
 
 ### Novidades
