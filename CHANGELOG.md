@@ -1,5 +1,17 @@
 # Novidades do Match2Date
 
+## 2026.11.27 · 30/11/2026
+
+### Novidades
+- Agora dá para editar um encontro direto na agenda: dia, hora, lugar e observação, com o botão "Editar".
+
+### Melhorias
+- A conversa que ela recusou, adiou ("depois eu te falo") ou que ficou sem vaga na agenda volta a andar: o bot retoma o convite com leveza em vez de ficar parado.
+
+### Correções
+- Um encontro já marcado deixou de ser desmarcado e marcado de novo a cada resposta, com o som de "encontro novo" tocando sem ter nada novo.
+- Algumas conversas do Tinder apareciam gravadas em dobro depois de uma mensagem com o nome da pessoa na frente. Isso foi corrigido.
+
 ## 2026.11.26 · 30/11/2026
 
 ### Novidades
