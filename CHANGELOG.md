@@ -1,5 +1,20 @@
 # Novidades do Match2Date
 
+## 2026.11.26 · 30/11/2026
+
+### Novidades
+- O bot só dá um encontro como marcado quando ela diz sim ao dia e à hora. Se ela disser que não sabia do encontro, ele dá razão a ela, tira da agenda e convida de novo.
+
+### Melhorias
+- A confirmação do encontro e o aviso do lugar agora vão como pergunta, com dia e hora, para ela responder sim ou não.
+- O bot curte mais mensagens dela no Tinder.
+- Quem escreve só com o emoji passa na frente da fila.
+- As fotos do WhatsApp aparecem maiores e mais nítidas.
+- Os ícones de "Sobre ela" e de ajuda ficaram mais claros.
+
+### Correções
+- Uma mensagem dela igual a uma que o bot já tinha mandado não é mais tratada como dele, e a conversa deixa de ficar parada esperando.
+
 ## 2026.11.25 · 30/11/2026
 
 ### Novidades
