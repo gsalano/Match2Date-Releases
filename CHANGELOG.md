@@ -1,5 +1,23 @@
 # Novidades do Match2Date
 
+## 2026.12.1 · 09/12/2026
+
+### Novidades
+- Agora dá para marcar pessoas como favoritas com a estrelinha, na conversa e na agenda, e filtrar só as favoritas.
+- Nova marca de prioridade (o raio no canto da conversa): a pessoa passa na frente da fila e a agenda não limita os encontros com ela.
+- Nova opção "Só lugares públicos" nos lugares preferidos: desligada, o bot segue a sua lista na ordem, inclusive para o primeiro encontro.
+
+### Melhorias
+- Quando ela diz "vamos nos falando", o bot para de perguntar o dia e só volta ao convite depois de uns dias, com uma pergunta nova.
+- A confirmação do encontro sai na véspera, e o lugar que você escolheu é contado a ela mesmo se ela não escrever.
+- O bot repete menos as mesmas palavras na mesma conversa, e o cumprimento combina com a hora do dia.
+- As fotos do Instagram aparecem mais nítidas.
+
+### Correções
+- O Instagram em português voltava a ficar pausado com o aviso de que a página tinha mudado. Isso foi corrigido.
+- O WhatsApp não trava mais ao abrir as conversas quando aparece o aviso de novidades do próprio WhatsApp.
+- Fotos e vídeos que você mandou deixaram de ser tratados como se fossem dela.
+
 ## 2026.11.27 · 30/11/2026
 
 ### Novidades
