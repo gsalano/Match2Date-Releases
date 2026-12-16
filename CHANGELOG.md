@@ -1,5 +1,22 @@
 # Novidades do Match2Date
 
+## 2026.12.2 · 16/12/2026
+
+### Novidades
+- Modo picante por pessoa: uma chama no topo da conversa liga o clima mais provocante, só quando ela puxa o assunto.
+- Filtros nas conversas: um funil ao lado da busca filtra por idade, distância, signo, etapa da conversa, interesse dela, prioridade e picante.
+- No topo da conversa agora aparecem a idade dela e etiquetas da etapa.
+
+### Melhorias
+- Quando ela responde citando uma mensagem, a citação aparece num cartão separado, como no WhatsApp.
+- O bot conversa com mais naturalidade sobre saúde, dinheiro e família quando o assunto pede.
+- Mais cuidado ao salvar contatos e ao levar a conversa do Instagram para o WhatsApp.
+
+### Correções
+- O Chrome do bot não fica mais parado quando o WhatsApp demora para baixar as mensagens ou o login trava.
+- A IA conectada volta a ser encontrada depois de uma atualização do programa dela.
+- A lista de conversas não passa mais da coluna.
+
 ## 2026.12.1 · 09/12/2026
 
 ### Novidades
