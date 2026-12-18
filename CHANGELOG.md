@@ -1,5 +1,20 @@
 # Novidades do Match2Date
 
+## 2026.12.3 · 18/12/2026
+
+### Novidades
+- Botão discreto no topo da conversa para pausar: o bot para de falar com aquela pessoa até você tocar de novo (também no app do celular).
+- Cada IA conectada ganhou "Trocar de conta", para entrar com outra conta sem apagar as demais.
+- Novo cartão nos Ajustes para marcar os dias e as horas em que você está ocupado e não pode ter date.
+- Nova opção "Usar só a IA preferida": o bot não passa para outra IA quando a escolhida fica sem cota.
+
+### Melhorias
+- As respostas do bot ficaram mais naturais, com a voz mais parecida com a sua.
+- O perfil dela do Tinder aparece em cartões, como no app.
+
+### Correções
+- O cartão "Conectar a IA" mostrava a situação errada quando uma IA ficava sem cota.
+
 ## 2026.12.2 · 16/12/2026
 
 ### Novidades
